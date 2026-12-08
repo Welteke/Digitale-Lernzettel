@@ -1,13 +1,14 @@
 const overview = document.querySelector("#overview");
-const subjects = { b2b: document.querySelector("#b2b"), statistik: document.querySelector("#statistik"), rechnungswesen: document.querySelector("#rechnungswesen") };
+const subjects = { b2b: document.querySelector("#b2b"), statistik: document.querySelector("#statistik"), rechnungswesen: document.querySelector("#rechnungswesen"), im: document.querySelector("#im") };
 const semesterLabels = { wse: "WSE 26/27", sose: "SoSE 27" };
 const pages = {
   semester: { title: "Semester", items: ["wse", "sose"] },
-  wse: { title: "Wintersemester 2026/27", icon: "snowflake", items: ["b2b", "statistik", "rechnungswesen"] },
+  wse: { title: "Wintersemester 2026/27", icon: "snowflake", items: ["b2b", "statistik", "rechnungswesen", "im"] },
   sose: { title: "Sommersemester 2027", icon: "sun", message: "Hier sind noch keine Fächer angelegt." },
   rechnungswesen: { title: "Externes Rechnungswesen", icon: "file" },
   statistik: { title: "Statistic", icon: "chart" },
-  b2b: { title: "B2B Marketing", icon: "building" }
+  b2b: { title: "B2B Marketing", icon: "building" },
+  im: { title: "International Management", icon: "globe" }
 };
 
 function pageUrl(page) {
