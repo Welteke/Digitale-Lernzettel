@@ -1157,3 +1157,19 @@ pre code { background: transparent; padding: 0; border-radius: 0; color: inherit
 .im-steps li:nth-child(2) { background: var(--peach); }
 .im-steps li:nth-child(3) { background: var(--mint); }
 .im-steps li:not(:last-child)::after { content: " →"; color: var(--accent); }
+#im .contents .im-practice-link-2 { margin-top: .25rem; }
+.im-practice h3 { margin-top: 1.65rem; }
+.im-quiz, .im-exam-case {
+  margin: .7rem 0;
+  padding: .8rem clamp(.8rem, 3vw, 1.1rem);
+  border: 1px solid var(--line);
+  border-radius: var(--sketch-edge);
+  background: #f8f4fc;
+}
+.im-quiz h4 { display: flex; gap: .6rem; align-items: baseline; line-height: 1.4; }
+.im-quiz h4 > span { flex: none; display: grid; place-items: center; min-width: 1.7rem; height: 1.7rem; border: 1.5px solid var(--ink); border-radius: 50%; background: var(--marker); font-family: var(--lettering); font-size: .85rem; }
+.im-practice .exam-solutions { margin-top: .75rem; background: var(--panel); }
+.im-practice .exam-solutions > summary { padding: .55rem .75rem; color: var(--accent); cursor: pointer; font-weight: 650; }
+.notes .im-exam-case h3 { margin-top: 0; }
+.im-exam-case { margin-top: 1.1rem; padding-block: 1rem; }
+.im-practice .exam-solution-body .comparison { margin-block: .2rem; }
